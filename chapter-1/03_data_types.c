@@ -11,5 +11,6 @@ int main()
     char c = 'A';
 
     printf("Integer value: %d\n", a);
-    printf("Float value: %.2f\n", b);
+    // % pore .2 ba .3 ja debe shei shongka bosbe
+    printf("Float value: %.3f\n", b);
 }
