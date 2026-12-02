@@ -54,3 +54,9 @@ Replace the source path and output name to run a different example. Each lesson 
 2. Compile and run it, then change an input or expression and observe the result.
 3. Attempt the matching practice problems without copying a solution.
 4. Keep each experiment in a separate file so the original lesson remains unchanged.
+
+## Additional resources
+
+- [Course handbooks and notes](https://www.codewithharry.com/notes)
+- [C programming cheatsheet](https://www.codewithharry.com/blogpost/c-cheatsheet/)
+- [Course video](https://www.youtube.com/watch?v=aZb0iu4uGwA)
