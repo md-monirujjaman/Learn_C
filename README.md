@@ -47,3 +47,10 @@ gcc .\chapter-0\01_first.c -o .\first.exe
 ```
 
 Replace the source path and output name to run a different example. Each lesson is a separate program, so compile only the file you want to try.
+
+## Suggested study routine
+
+1. Read the lesson source and identify the C statements being introduced.
+2. Compile and run it, then change an input or expression and observe the result.
+3. Attempt the matching practice problems without copying a solution.
+4. Keep each experiment in a separate file so the original lesson remains unchanged.
