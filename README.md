@@ -36,3 +36,14 @@ The `chapter-4/` folder begins the loop section. Open `chapter-4/01_loop.c` and 
 ## Practice sets
 
 The practice folders contain standalone C source files with numbered names. Work through each set after its matching lesson folder; try solving a problem before opening or running its source file.
+
+## Compile and run an example
+
+With GCC installed and available in PowerShell, compile one source file at a time from the repository root:
+
+```powershell
+gcc .\chapter-0\01_first.c -o .\first.exe
+.\first.exe
+```
+
+Replace the source path and output name to run a different example. Each lesson is a separate program, so compile only the file you want to try.
