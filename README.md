@@ -32,3 +32,7 @@ In `chapter-3/`, examples cover `if`/`else`, non-zero conditions, logical operat
 ## Loop lessons
 
 The `chapter-4/` folder begins the loop section. Open `chapter-4/01_loop.c` and use it as a starting point for experimenting with repetition in C.
+
+## Practice sets
+
+The practice folders contain standalone C source files with numbered names. Work through each set after its matching lesson folder; try solving a problem before opening or running its source file.
