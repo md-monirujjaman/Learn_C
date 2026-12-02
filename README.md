@@ -24,3 +24,7 @@ Start with `chapter-0/01_first.c`, then work through `chapter-1/` for variables,
 ## Variables and operators
 
 The `CHAPTER-2/` examples continue with variables, arithmetic operators, type conversion, associativity, and type casting. The `CHAPTER 2-PRACTICE SET/` folder contains five exercises for applying these ideas.
+
+## Conditional statements
+
+In `chapter-3/`, examples cover `if`/`else`, non-zero conditions, logical operators, `else if`, the conditional operator, and `switch`. Try the quiz and then solve the six numbered exercises in `CHAPTER 3-PRACTICE SET/`.
