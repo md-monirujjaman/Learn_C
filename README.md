@@ -20,3 +20,7 @@ Folder capitalization and naming follow the existing repository structure.
 ## Getting started: first programs and basics
 
 Start with `chapter-0/01_first.c`, then work through `chapter-1/` for variables, naming rules, data types, `sizeof`, comments, `scanf`, and escape sequences. The Chapter 1 practice set has five numbered exercises to reinforce these basics.
+
+## Variables and operators
+
+The `CHAPTER-2/` examples continue with variables, arithmetic operators, type conversion, associativity, and type casting. The `CHAPTER 2-PRACTICE SET/` folder contains five exercises for applying these ideas.
