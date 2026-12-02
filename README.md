@@ -3,3 +3,16 @@
 This repository contains C programming examples and practice problems collected while working through a beginner-friendly course. The source files are grouped by topic so you can follow the material from basic syntax to conditional logic and loops.
 
 The examples accompany [The Ultimate C Programming Course](https://www.youtube.com/watch?v=aZb0iu4uGwA). Use the code as a learning aid: read each example, compile it, and try changing it yourself.
+
+## Repository map
+
+The lesson files and exercises are kept in these folders:
+
+- `chapter-0/` - first C program
+- `chapter-1/` - introductory language concepts
+- `CHAPTER-2/` - variables, operators, and type conversion
+- `chapter-3/` - conditional statements
+- `chapter-4/` - loop-related lesson files
+- `CHAPTER 1-PRACTICE SET/`, `CHAPTER 2-PRACTICE SET/`, and `CHAPTER 3-PRACTICE SET/` - chapter exercises
+
+Folder capitalization and naming follow the existing repository structure.
