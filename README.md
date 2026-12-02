@@ -28,3 +28,7 @@ The `CHAPTER-2/` examples continue with variables, arithmetic operators, type co
 ## Conditional statements
 
 In `chapter-3/`, examples cover `if`/`else`, non-zero conditions, logical operators, `else if`, the conditional operator, and `switch`. Try the quiz and then solve the six numbered exercises in `CHAPTER 3-PRACTICE SET/`.
+
+## Loop lessons
+
+The `chapter-4/` folder begins the loop section. Open `chapter-4/01_loop.c` and use it as a starting point for experimenting with repetition in C.
