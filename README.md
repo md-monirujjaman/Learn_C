@@ -16,3 +16,7 @@ The lesson files and exercises are kept in these folders:
 - `CHAPTER 1-PRACTICE SET/`, `CHAPTER 2-PRACTICE SET/`, and `CHAPTER 3-PRACTICE SET/` - chapter exercises
 
 Folder capitalization and naming follow the existing repository structure.
+
+## Getting started: first programs and basics
+
+Start with `chapter-0/01_first.c`, then work through `chapter-1/` for variables, naming rules, data types, `sizeof`, comments, `scanf`, and escape sequences. The Chapter 1 practice set has five numbered exercises to reinforce these basics.
