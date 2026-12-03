@@ -25,6 +25,12 @@ int main()
         doCount++;
     } while (doCount <= birthdayCount);
 
+    printf("\nCountdown:\n");
+    for (int count = birthdayCount; count > 0; count--)
+    {
+        printf("%d\n", count);
+    }
+
     return 0;
 }
 
