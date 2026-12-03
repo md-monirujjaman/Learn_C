@@ -4,9 +4,9 @@ int main()
 {
     int birthdayCount = 5;
 
-    for (int count = 0; count < birthdayCount; count++)
+    for (int count = 1; count <= birthdayCount; count++)
     {
-        printf("happy birthday\n");
+        printf("happy birthday %d\n", count);
     }
 
     return 0;
