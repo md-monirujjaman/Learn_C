@@ -2,11 +2,10 @@
 
 int main()
 {
-    printf("happy birthday\n");
-    printf("happy birthday\n");
-    printf("happy birthday\n");
-    printf("happy birthday\n");
-    printf("happy birthday\n");
+    for (int count = 0; count < 5; count++)
+    {
+        printf("happy birthday\n");
+    }
 
     return 0;
 }
