@@ -31,6 +31,13 @@ int main()
         printf("%d\n", count);
     }
 
+    int total = 0;
+    for (int count = 1; count <= birthdayCount; count++)
+    {
+        total += count;
+    }
+    printf("\nSum from 1 to %d: %d\n", birthdayCount, total);
+
     return 0;
 }
 
