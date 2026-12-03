@@ -17,6 +17,14 @@ int main()
         count++;
     }
 
+    printf("\nDo-while loop:\n");
+    int doCount = 1;
+    do
+    {
+        printf("happy birthday %d\n", doCount);
+        doCount++;
+    } while (doCount <= birthdayCount);
+
     return 0;
 }
 
