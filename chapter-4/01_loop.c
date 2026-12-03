@@ -38,6 +38,16 @@ int main()
     }
     printf("\nSum from 1 to %d: %d\n", birthdayCount, total);
 
+    printf("\nOdd numbers:\n");
+    for (int count = 1; count <= birthdayCount; count++)
+    {
+        if (count % 2 == 0)
+        {
+            continue;
+        }
+        printf("%d\n", count);
+    }
+
     return 0;
 }
 
