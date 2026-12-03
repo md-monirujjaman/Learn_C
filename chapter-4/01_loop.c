@@ -48,6 +48,16 @@ int main()
         printf("%d\n", count);
     }
 
+    printf("\nStop at 3:\n");
+    for (int count = 1; count <= birthdayCount; count++)
+    {
+        if (count > 3)
+        {
+            break;
+        }
+        printf("%d\n", count);
+    }
+
     return 0;
 }
 
