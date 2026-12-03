@@ -58,6 +58,15 @@ int main()
         printf("%d\n", count);
     }
 
+    printf("\nMultiplication table:\n");
+    for (int row = 1; row <= birthdayCount; row++)
+    {
+        for (int column = 1; column <= birthdayCount; column++)
+        {
+            printf("%d x %d = %d\n", row, column, row * column);
+        }
+    }
+
     return 0;
 }
 
