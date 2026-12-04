@@ -60,6 +60,12 @@ gcc ".\chapter-4\01_loop.c" -o ".\loops.exe"
 
 Replace the source path and output filename with the program you want to try. Compile one `.c` file at a time: lesson and practice files are separate programs, and many define their own `main` function. Programs that use `scanf` wait for you to enter input in the terminal.
 
+To ask GCC for additional warnings while compiling, add `-Wall` and `-Wextra`:
+
+```powershell
+gcc -std=c11 -Wall -Wextra ".\chapter-0\01_first.c" -o ".\first.exe"
+```
+
 Each source file is a standalone example rather than a part of one combined application. Choose the lesson or exercise you want to run, compile that file, and then launch its output executable.
 
 ## Suggested study routine
