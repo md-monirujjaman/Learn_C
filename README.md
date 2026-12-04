@@ -51,6 +51,13 @@ gcc ".\CHAPTER 1-PRACTICE SET\01_problem1.c" -o ".\problem1.exe"
 .\problem1.exe
 ```
 
+For example, build the loop lesson with a different output name:
+
+```powershell
+gcc ".\chapter-4\01_loop.c" -o ".\loops.exe"
+.\loops.exe
+```
+
 Replace the source path and output filename with the program you want to try. Compile one `.c` file at a time: lesson and practice files are separate programs, and many define their own `main` function. Programs that use `scanf` wait for you to enter input in the terminal.
 
 Each source file is a standalone example rather than a part of one combined application. Choose the lesson or exercise you want to run, compile that file, and then launch its output executable.
