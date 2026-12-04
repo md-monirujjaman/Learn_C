@@ -2,6 +2,14 @@
 
 A collection of beginner-friendly C lessons and practice programs. The examples follow the course [The Ultimate C Programming Course](https://www.youtube.com/watch?v=aZb0iu4uGwA) and progress from a first program through variables, operators, decisions, and loops.
 
+## Contents
+
+- [Repository structure](#repository-structure)
+- [Prerequisites](#prerequisites)
+- [Compile and run a program](#compile-and-run-a-program)
+- [Suggested study routine](#suggested-study-routine)
+- [Additional resources](#additional-resources)
+
 ## Repository structure
 
 - `chapter-0/` - first C program.
