@@ -1,59 +1,55 @@
 # Learn C
 
-This repository contains C programming examples and practice problems collected while working through a beginner-friendly course. The source files are grouped by topic so you can follow the material from basic syntax to conditional logic and loops.
+A collection of beginner-friendly C lessons and practice programs. The examples follow the course [The Ultimate C Programming Course](https://www.youtube.com/watch?v=aZb0iu4uGwA) and progress from a first program through variables, operators, decisions, and loops.
 
-The examples accompany [The Ultimate C Programming Course](https://www.youtube.com/watch?v=aZb0iu4uGwA). Use the code as a learning aid: read each example, compile it, and try changing it yourself.
+## Repository structure
 
-## Repository map
+- `chapter-0/` - first C program.
+- `chapter-1/` - variables, naming rules, data types, `sizeof`, comments, `scanf`, and escape sequences.
+- `CHAPTER-2/` - variables, arithmetic operators, type conversion, associativity, and type casting.
+- `chapter-3/` - conditionals, logical operators, the conditional operator, `switch`, and a quiz.
+- `chapter-4/` - `for`, `while`, and `do-while` loops, including examples of `break`, `continue`, and nested loops.
+- `CHAPTER 1-PRACTICE SET/` - five numbered practice programs.
+- `CHAPTER 2-PRACTICE SET/` - five numbered practice programs.
+- `CHAPTER 3-PRACTICE SET/` - six numbered practice programs.
 
-The lesson files and exercises are kept in these folders:
+Folder names and capitalization are kept as they appear in the repository. Some filenames also retain their original spelling; use the paths shown in the repository rather than renaming them in commands.
 
-- `chapter-0/` - first C program
-- `chapter-1/` - introductory language concepts
-- `CHAPTER-2/` - variables, operators, and type conversion
-- `chapter-3/` - conditional statements
-- `chapter-4/` - loop-related lesson files
-- `CHAPTER 1-PRACTICE SET/`, `CHAPTER 2-PRACTICE SET/`, and `CHAPTER 3-PRACTICE SET/` - chapter exercises
+## Prerequisites
 
-Folder capitalization and naming follow the existing repository structure.
-
-## Getting started: first programs and basics
-
-Start with `chapter-0/01_first.c`, then work through `chapter-1/` for variables, naming rules, data types, `sizeof`, comments, `scanf`, and escape sequences. The Chapter 1 practice set has five numbered exercises to reinforce these basics.
-
-## Variables and operators
-
-The `CHAPTER-2/` examples continue with variables, arithmetic operators, type conversion, associativity, and type casting. The `CHAPTER 2-PRACTICE SET/` folder contains five exercises for applying these ideas.
-
-## Conditional statements
-
-In `chapter-3/`, examples cover `if`/`else`, non-zero conditions, logical operators, `else if`, the conditional operator, and `switch`. Try the quiz and then solve the six numbered exercises in `CHAPTER 3-PRACTICE SET/`.
-
-## Loop lessons
-
-The `chapter-4/` folder begins the loop section. Open `chapter-4/01_loop.c` and use it as a starting point for experimenting with repetition in C.
-
-## Practice sets
-
-The practice folders contain standalone C source files with numbered names. Work through each set after its matching lesson folder; try solving a problem before opening or running its source file.
-
-## Compile and run an example
-
-With GCC installed and available in PowerShell, compile one source file at a time from the repository root:
+Install GCC and make sure `gcc` is available in your PowerShell `PATH`. Check that it is set up by opening PowerShell in the repository folder and running:
 
 ```powershell
-gcc .\chapter-0\01_first.c -o .\first.exe
+gcc --version
+```
+
+If PowerShell reports that `gcc` is not recognized, install a GCC toolchain for your system or add its `bin` directory to `PATH`, then open a new PowerShell window.
+
+## Compile and run a program
+
+Run commands from the repository root. For example, compile and run the first program:
+
+```powershell
+gcc ".\chapter-0\01_first.c" -o ".\first.exe"
 .\first.exe
 ```
 
-Replace the source path and output name to run a different example. Each lesson is a separate program, so compile only the file you want to try.
+To compile a practice program, quote its path because the folder name contains spaces:
+
+```powershell
+gcc ".\CHAPTER 1-PRACTICE SET\01_problem1.c" -o ".\problem1.exe"
+.\problem1.exe
+```
+
+Replace the source path and output filename with the program you want to try. Compile one `.c` file at a time: lesson and practice files are separate programs, and many define their own `main` function. Programs that use `scanf` wait for you to enter input in the terminal.
 
 ## Suggested study routine
 
-1. Read the lesson source and identify the C statements being introduced.
-2. Compile and run it, then change an input or expression and observe the result.
-3. Attempt the matching practice problems without copying a solution.
-4. Keep each experiment in a separate file so the original lesson remains unchanged.
+1. Start with `chapter-0/01_first.c`, then follow the lesson folders in order.
+2. Read a program, compile it, and run it from PowerShell.
+3. Change an input or expression and observe how the output changes.
+4. Try each practice problem yourself, then use its source file to compare and learn.
+5. Keep experiments in separate files so the original examples remain unchanged.
 
 ## Additional resources
 
