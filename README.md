@@ -53,6 +53,8 @@ gcc ".\CHAPTER 1-PRACTICE SET\01_problem1.c" -o ".\problem1.exe"
 
 Replace the source path and output filename with the program you want to try. Compile one `.c` file at a time: lesson and practice files are separate programs, and many define their own `main` function. Programs that use `scanf` wait for you to enter input in the terminal.
 
+Each source file is a standalone example rather than a part of one combined application. Choose the lesson or exercise you want to run, compile that file, and then launch its output executable.
+
 ## Suggested study routine
 
 1. Start with `chapter-0/01_first.c`, then follow the lesson folders in order.
