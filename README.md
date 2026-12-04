@@ -58,6 +58,8 @@ gcc ".\chapter-4\01_loop.c" -o ".\loops.exe"
 .\loops.exe
 ```
 
+Choose an output name that makes it clear which source file it came from. If you reuse an existing output filename, GCC replaces that executable.
+
 Replace the source path and output filename with the program you want to try. Compile one `.c` file at a time: lesson and practice files are separate programs, and many define their own `main` function. Programs that use `scanf` wait for you to enter input in the terminal.
 
 To ask GCC for additional warnings while compiling, add `-Wall` and `-Wextra`:
