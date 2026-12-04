@@ -66,6 +66,14 @@ To ask GCC for additional warnings while compiling, add `-Wall` and `-Wextra`:
 gcc -std=c11 -Wall -Wextra ".\chapter-0\01_first.c" -o ".\first.exe"
 ```
 
+### Troubleshooting
+
+| What you see | What to check |
+| --- | --- |
+| `gcc` is not recognized | Confirm GCC is installed and its `bin` folder is on `PATH`; open a new PowerShell window afterward. |
+| The source file cannot be found | Run the command from the repository root and copy the folder and filename exactly, including capitalization. Quote paths that contain spaces. |
+| The executable is not recognized | In PowerShell, run it with the current-directory prefix, for example `.\first.exe`. |
+
 Each source file is a standalone example rather than a part of one combined application. Choose the lesson or exercise you want to run, compile that file, and then launch its output executable.
 
 ### Entering input
