@@ -93,6 +93,10 @@ gcc ".\chapter-1\06_scanf.c" -o ".\scanf-example.exe"
 4. Try each practice problem yourself, then use its source file to compare and learn.
 5. Keep experiments in separate files so the original examples remain unchanged.
 
+## Working through the practice sets
+
+Choose the practice folder that matches the chapter you have studied. Work through its numbered files one at a time; before compiling a file, try writing your own solution in a separate source file. Then compare your approach with the example and test it with different inputs.
+
 ## Additional resources
 
 - [Course handbooks and notes](https://www.codewithharry.com/notes)
