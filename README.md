@@ -12,14 +12,16 @@ A collection of beginner-friendly C lessons and practice programs. The examples 
 
 ## Repository structure
 
-- `chapter-0/` - first C program.
-- `chapter-1/` - variables, naming rules, data types, `sizeof`, comments, `scanf`, and escape sequences.
-- `CHAPTER-2/` - variables, arithmetic operators, type conversion, associativity, and type casting.
-- `chapter-3/` - conditionals, logical operators, the conditional operator, `switch`, and a quiz.
-- `chapter-4/` - `for`, `while`, and `do-while` loops, including examples of `break`, `continue`, and nested loops.
-- `CHAPTER 1-PRACTICE SET/` - five numbered practice programs.
-- `CHAPTER 2-PRACTICE SET/` - five numbered practice programs.
-- `CHAPTER 3-PRACTICE SET/` - six numbered practice programs.
+| Folder | Topics | Suggested starting file |
+| --- | --- | --- |
+| `chapter-0/` | First C program | `chapter-0/01_first.c` |
+| `chapter-1/` | Variables, data types, `sizeof`, comments, `scanf`, and escape sequences | `chapter-1/01_variables.c` |
+| `CHAPTER-2/` | Variables, arithmetic, type conversion, associativity, and type casting | `CHAPTER-2/01_variable.c` |
+| `chapter-3/` | Conditions, logical operators, the conditional operator, `switch`, and a quiz | `chapter-3/01_conditionals.c` |
+| `chapter-4/` | `for`, `while`, and `do-while` loops, plus `break`, `continue`, and nested loops | `chapter-4/01_loop.c` |
+| `CHAPTER 1-PRACTICE SET/` | Five numbered practice programs | `CHAPTER 1-PRACTICE SET/01_problem1.c` |
+| `CHAPTER 2-PRACTICE SET/` | Five numbered practice programs | `CHAPTER 2-PRACTICE SET/01_problem.c` |
+| `CHAPTER 3-PRACTICE SET/` | Six numbered practice programs | `CHAPTER 3-PRACTICE SET/01_problem.c` |
 
 Folder names and capitalization are kept as they appear in the repository. Some filenames also retain their original spelling; use the paths shown in the repository rather than renaming them in commands.
 
