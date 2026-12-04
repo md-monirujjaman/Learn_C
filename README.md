@@ -68,6 +68,15 @@ gcc -std=c11 -Wall -Wextra ".\chapter-0\01_first.c" -o ".\first.exe"
 
 Each source file is a standalone example rather than a part of one combined application. Choose the lesson or exercise you want to run, compile that file, and then launch its output executable.
 
+### Entering input
+
+The `chapter-1/06_scanf.c` example reads an integer from the terminal. Compile and run it, then type a number and press Enter:
+
+```powershell
+gcc ".\chapter-1\06_scanf.c" -o ".\scanf-example.exe"
+.\scanf-example.exe
+```
+
 ## Suggested study routine
 
 1. Start with `chapter-0/01_first.c`, then follow the lesson folders in order.
